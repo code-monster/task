@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	name = code-monster
+	email = code-monster@users.noreply.github.com
+[remote "origin"]
+	url = https://github.com/code-monster/TRM_TASK.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
